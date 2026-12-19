@@ -8,4 +8,8 @@ Canal de conteúdo do app Android de Adonias Nascimento.
 
 ## Atualizações
 
-`version.json` aponta para `biblia-v<N>.json` por número de versão e contém a soma SHA-256 do arquivo. Publique uma nova cópia numerada e o manifesto juntos; não altere edições já numeradas. O app confere a integridade e a estrutura dos 66 livros antes de trocar a cópia offline. Este canal não distribui código executável nem substitui o próprio APK.
+`version.json` aponta para `biblia-v<N>.json` por número de versão e contém a soma SHA-256 do arquivo. Publique uma nova cópia numerada e o manifesto juntos; não altere edições já numeradas. O app confere a integridade e a estrutura dos 66 livros antes de trocar a cópia offline. Esse canal de texto não substitui o próprio APK.
+
+## Interface (app 1.1.0 ou mais recente)
+
+`interface-version.json` indica a edição da interface. Publique primeiro o pacote assinado `interface-v<N>.json`, depois atualize o manifesto. O pacote pode alterar HTML, CSS e JavaScript das telas, mas não o motor Android. O aplicativo verifica a assinatura antes de ativar o pacote, armazena os arquivos localmente e mantém uma interface de fábrica para recuperação. Não publique chaves privadas. Favoritos e preferências ficam no aparelho.
